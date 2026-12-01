@@ -1,0 +1,2 @@
+Model,Accuracy,Macro F1,Weighted F1,Training Time (s),Split,Features,Parameters,C,Scaling,Class Weight
+AAC + Logistic Regression,0.4921497584541063,0.32682891246353496,0.466495751107269,0.15636949997860938,Validation,20,210,1.0,True,None

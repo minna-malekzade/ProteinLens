@@ -30,3 +30,7 @@ data/processed/
 # Operating system files
 .DS_Store
 Thumbs.db
+
+# Trained model artifacts
+*.joblib
+

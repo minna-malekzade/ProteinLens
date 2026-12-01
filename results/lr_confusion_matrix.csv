@@ -1,0 +1,11 @@
+,Cell.membrane,Cytoplasm,Endoplasmic.reticulum,Extracellular,Golgi.apparatus,Lysosome/Vacuole,Mitochondrion,Nucleus,Peroxisome,Plastid
+Cell.membrane,85,12,15,14,1,0,3,25,0,5
+Cytoplasm,12,99,2,9,0,1,19,151,0,10
+Endoplasmic.reticulum,24,17,36,4,0,1,7,11,0,3
+Extracellular,16,13,5,146,0,0,18,29,0,8
+Golgi.apparatus,9,7,8,4,0,0,6,7,0,2
+Lysosome/Vacuole,17,3,3,6,0,2,0,4,0,3
+Mitochondrion,6,39,7,12,1,0,49,63,0,4
+Nucleus,6,70,5,19,1,1,11,369,0,2
+Peroxisome,2,5,2,0,0,0,7,0,0,3
+Plastid,9,18,2,4,0,0,4,24,0,29
