@@ -1,0 +1,2 @@
+Experiment,Seed,Embedding Dim,Filters,Kernel Size,Dense Units,Dropout,Learning Rate,Class Weighting,L2,Accuracy,Macro Precision,Macro Recall,Macro F1,Weighted F1,Best Epoch,Epochs Trained,Parameters,Training Time (s)
+E5_Balanced_Kernel9,42,64,64,9,64,0.3,0.001,True,0.0,0.5048309178743962,0.418324143450264,0.395126288224761,0.3988789070311966,0.5135048874380828,21,28,43146,251.8670861999999

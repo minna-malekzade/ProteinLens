@@ -34,3 +34,15 @@ Thumbs.db
 # Trained model artifacts
 *.joblib
 
+# Frontend dependencies and build outputs
+# node_modules/
+# dist/
+
+# Archived React frontend
+/frontend_react/
+
+# Node dependencies and build outputs
+node_modules/
+dist/
+# Keras model artifacts
+*.keras
